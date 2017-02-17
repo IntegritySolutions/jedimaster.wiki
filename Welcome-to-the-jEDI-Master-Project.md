@@ -1,7 +1,7 @@
 # Welcome #
 We here at Integrity Solutions are very excited that you have decided to come on-board with our project! We are looking forward to working with you and receiving the benefits of your insight and skills.
 
-Our goal is for this project to be beneficial to all involved. We believe in treating others with the utmost respect and expect the same from everyone who participates in this project. We have some rules that we expect everyone to follow, with penalties for those who do not. These are discussed in the section titles "Rules of Conduct." 
+Our goal is for this project to be beneficial to all involved. We believe in treating others with the utmost respect and expect the same from everyone who participates in this project. We have some rules that we expect everyone to follow, with penalties for those who do not. These are discussed in the section titled "Rules of Conduct." 
 
 Our aim is to create high quality products that will be extremely useful for our end users. To this end, we have coding requirements that need to be followed. Following these coding requirements will also help each of us to follow the Rules of Conduct, as our coding requirements also call for respect for others. See the section titled "Coding Standards" for more information.
 
