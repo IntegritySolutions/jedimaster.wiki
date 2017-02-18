@@ -54,23 +54,27 @@ Either of these comment styles are valid. I tend toward the first option, but oc
 
 Another thing to comment is debugging code. I tend to be a little extravagant when commenting these blocks of code and do the following:
 ```java
-    ///////////////////////////////////////////////////////
-    // DEBUGGING CODE: Remove before release build.      //
-    ///////////////////////////////////////////////////////
-    for ( int x = 0; x < args.length; x++ ) {           //
-        System.out.println(args[x]);                     //
-    }                                                    //
-    ///////////////////////////////////////////////////////
-    // END DEBUGGING CODE.                               //
-    ///////////////////////////////////////////////////////
+    ////////////////////////////////////////////////////////
+    // DEBUGGING CODE: Remove before release build.       //
+    ////////////////////////////////////////////////////////
+    // Loop through the provided arguments...             //
+    for ( int x = 0; x < args.length; x++ ) {             //
+        // Print their values to the standard output.     //
+        System.out.println("args[" + x + "]: " + args[x]);//
+    }                                                     //
+    ////////////////////////////////////////////////////////
+    // END DEBUGGING CODE.                                //
+    ////////////////////////////////////////////////////////
 ```
 This type of commenting, as I said, is a bit extravagant, but it's how I do it so that I know all of the debugging code to remove before a release build. This is **not** *required*, however, you will need to do something to set apart any debugging code that you create, marking its beginning and end, so that it can be fully removed prior to a release build. This example is even a little simplified, because I usually put comments as to what the debugging code is doing and why in the "header" section of the debugging code comments.
 
 Another valid way of marking debugging code would be:
 ```java
     // DEBUGGING CODE:
+    // Loop through the provided arguments...
     for ( int x = 0; x < args.length; x++ ) {
-        System.out.println(args[x]);
+        // Print their values to the standard output. 
+        System.out.println("args[" + x + "]: " + args[x]);
     }
     // END DEBUGGING CODE
 ```
