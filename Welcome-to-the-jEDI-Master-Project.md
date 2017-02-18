@@ -17,42 +17,43 @@ That's it. Those are our rules of conduct. Easy enough, right? ;-)
 ## Coding Standards ##
 We believe in **always** giving credit where credit is due. To this end, we ask that you place a JavaDoc comment block above any function that you create with an `@author` tag and provide your name and the date you created the function in parenthesis. Example:
 
+```java
     /**
      * @author John Dough (February 17, 2017)
      */
-
+```
 Following with the above, if you modify someone else's code, please leave their `@author` tag in place and add your own `@author` tag below it, with the modification date in parenthesis. Example:
-
+```java
     /**
      * @author John Dough (February 17, 2017)
      * @author Jane Dough (Modified: February 19, 2017)
      */
-
+```
 For non-JavaDoc comments, just leave off the at (@) character, but still place your name and the creation or modification date above your code. (This is *not* a requirement)
 
 For all code, and I can't emphasize this enough, **COMMENT, COMMENT, COMMENT**. There is no such thing as too many comments. I've spent numerous hours in the past trying to figure out just what I was thinking when I've looked at code I wrote days, weeks, months or years earlier. Comments help us to understand what we did, why we did and how it works. Comments will be much appreciated in the future while we are maintaining, fixing or updating the code.
 
 When it comes to comments, you have options. Obviously, if you are only putting a short comment at the end of a line of code, you will use the single line comment:
-
+```java
     int x = 0; // Initializing a counter.
-
+```
 If you are commenting on a construct before the code you are commenting on, you have two choices, depending upon your coding style:
-
+```java
     // This is one option for a multi-line
     //+ comment using the single-line comment
     //+ tokens. This is option one (1).
-
+```
 or:
-
+```java
     /* This is the other option for a multi-
      * line comment using the multi-line
      * comment tokens. This is option two (2).
      */
-
+```
 Either of these comment styles are valid. I tend toward the first option, but occasionally use the second, though that's rare.
 
 Another thing to comment is debugging code. I tend to be a little extravagant when commenting these blocks of code and do the following:
-
+```java
     ///////////////////////////////////////////////////////
     // DEBUGGING CODE: Remove before release build.      //
     ///////////////////////////////////////////////////////
@@ -62,21 +63,21 @@ Another thing to comment is debugging code. I tend to be a little extravagant wh
     ///////////////////////////////////////////////////////
     // END DEBUGGING CODE.                               //
     ///////////////////////////////////////////////////////
-
+```
 This type of commenting, as I said, is a bit extravagant, but it's how I do it so that I know all of the debugging code to remove before a release build. This is **not** *required*, however, you will need to do something to set apart any debugging code that you create, marking its beginning and end, so that it can be fully removed prior to a release build. This example is even a little simplified, because I usually put comments as to what the debugging code is doing and why in the "header" section of the debugging code comments.
 
 Another valid way of marking debugging code would be:
-
+```java
     // DEBUGGING CODE:
     for ( int x = 0; x < args.length; x++ ) {
         System.out.println(args[x]);
     }
     // END DEBUGGING CODE
-
+```
 Notice that this still marks the beginning and end of the debugging code block. Any method you choose to mark your debugging code will suffice, we just ask that you be consistent.
 
 For **all** classes, fields, functions, methods, constructors and destructors, we require JavaDoc comments that are useful and descriptive for what they are commenting. This applies to our Rules of Conduct, being professional and respectful. By creating quality JavaDoc comments, you are helping the rest of the team to be able to understand what you are doing, why you are doing it and how they can use what you created. For example:
-
+```java
     /**
      * <strong>Element Position in Segment</strong> <em>Data Element:</em> 722
      * <p>
@@ -90,11 +91,11 @@ For **all** classes, fields, functions, methods, constructors and destructors, w
      * value is 0 for an error in the segment ID.
      */
     private Integer AK401;   // Element Position in Segment
-
+```
 This example is for the AK401 field of the AK4 Segment of a Functional Acknowledgment (997) EDI document transmission. This JavaDoc comment block describes everything about the AK401 field and the data that it stores. From this documentation, another developer can determine that the field has a maximum of two (2) characters length requirement and that one (1) character is required, so the field may not be empty. Furthermore, another developer can know that this field's data is numerical and can be converted to or from a zero-filled string. Also, they know that the data in this field is mandatory, therefore there must be data present. That developer can also gain an understanding of the data that is in that field and what it means by the detailed description of that data. Because of the detailed description, a developer will know that if this field's value is zero (0), an error was discovered in the original transmission.
 
 Here is the JavaDoc comment for the AK4 Segment class:
-
+```java
     /**
      * <table border="0" summary="">
      *  <tr>
@@ -225,7 +226,7 @@ Here is the JavaDoc comment for the AK4 Segment class:
     public class DataElementNote {
         // Class member fields and functionality goes here.
     }
-
+```
 What you see above is rendered as the following once it has been compiled with `javadoc`:
 
 ![AK4Segment Class JavaDoc Screenshot](https://goo.gl/photos/ZHyWbanYcubwfFQZ7)
