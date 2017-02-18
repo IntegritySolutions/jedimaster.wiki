@@ -233,8 +233,7 @@ Here is the JavaDoc comment for the AK4 Segment class:
 ```
 What you see above is rendered as the following once it has been compiled with `javadoc`:
 
-![AK4Segment Class JavaDoc Screenshot](https://goo.gl/photos/ZHyWbanYcubwfFQZ7)
-[AK4Segment Class JavaDoc Screenshot](https://goo.gl/photos/ZHyWbanYcubwfFQZ7)
+![AK4Segment Class JavaDoc Screenshot](https://github.com/IntegritySolutions/jedimaster/blob/master/AK4Segment-JavaDoc.png)
 
 As you can see, this provides great detail about the `AK4Segment` class as a whole. This documentation is styled after the reference documents we use to understand the various elements, segments and data of an EDI transmission. By having this as our JavaDoc comment block, we don't need to leave the comfort of the IDE to look at the reference documentation, as it pops up inline in the IDE.
 
